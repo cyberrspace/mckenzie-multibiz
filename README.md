@@ -4,7 +4,7 @@ Marketing website for **McKenzie Multibiz LLC**, a digital agency in Albuquerque
 
 🔗 **Live site:** https://mckenziemultibizllc.com
 
-![McKenzie Multibiz website](screenshot.png)
+![McKenzie Multibiz website](Mckenzie.png)
 
 
 ## Built with
